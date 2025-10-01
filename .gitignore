@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BUNKA — Proveedor de Autopartes</title>
+  <meta name="description" content="BUNKA — Proveedor confiable de autopartes en Coyoacán, Ciudad de México. Contáctanos: bunkagrupo@gmail.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent1:#6ee7b7;
+      --accent2:#7c5cff;
+      --muted:#9aa4b2;
+      --glass: rgba(255,255,255,0.04);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#071021 0%, #0b1220 100%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+    .container{max-width:1100px;margin:48px auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent1),var(--accent2));
+      display:flex;align-items:center;justify-content:center;font-weight:800;color:#08202a;font-size:18px;box-shadow:0 6px 18px rgba(0,0,0,0.5)
+    }
+    .brand h1{margin:0;font-size:20px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a.cta{background:linear-gradient(90deg,var(--accent1),var(--accent2));padding:10px 14px;border-radius:10px;color:#012;box-shadow:0 6px 20px rgba(124,92,255,0.12)}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:28px;align-items:center}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:16px;box-shadow:0 8px 40px rgba(2,6,23,0.6)}
+    .eyebrow{color:var(--accent1);font-weight:700;letter-spacing:0.6px}
+    .super{font-size:34px;margin:12px 0 8px}
+    .lead{color:var(--muted);margin-bottom:18px}
+    .actions{display:flex;gap:12px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#012}
+    .btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+    .svc{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px}
+    .svc h3{margin:0 0 8px}
+    .muted{color:var(--muted)}
+
+    footer{margin-top:48px;padding:20px;border-top:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr;}
+      .services{grid-template-columns:1fr 1fr}
+    }
+    @media (max-width:520px){
+      .services{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">B</div>
+        <div>
+          <h1>BUNKA</h1>
+          <div class="muted">Proveedor confiable de autopartes</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicios">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto" class="cta">Contáctanos</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <div class="eyebrow">Calidad y Confianza</div>
+        <h2 class="super">BUNKA — Tu aliado en autopartes seguras y confiables</h2>
+        <p class="lead">Somos una empresa ubicada en Coyoacán, Ciudad de México. Nuestro objetivo es convertirnos en tu proveedor de confianza para la adquisición segura de autopartes.</p>
+
+        <div class="actions">
+          <button class="btn btn-primary" onclick="openMail()">Escríbenos: bunkagrupo@gmail.com</button>
+          <a class="btn btn-outline" href="#servicios">Ver productos</a>
+        </div>
+      </div>
+      <aside>
+        <img src="https://cdn.pixabay.com/photo/2016/10/20/18/35/auto-1757888_1280.jpg" alt="Autoparte en 3D" style="width:100%;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.5)" />
+      </aside>
+    </section>
+
+    <section id="servicios" class="services">
+      <div class="svc">
+        <img src="https://cdn.pixabay.com/photo/2017/08/06/00/57/car-engine-2586942_1280.jpg" alt="Motor autoparte" style="width:100%;border-radius:10px;margin-bottom:10px" />
+        <h3>Motores</h3>
+        <div class="muted">Autopartes de motor confiables y seguras para cualquier tipo de vehículo.</div>
+      </div>
+
+      <div class="svc">
+        <img src="https://cdn.pixabay.com/photo/2017/08/06/00/57/car-brake-2586941_1280.jpg" alt="Frenos autoparte" style="width:100%;border-radius:10px;margin-bottom:10px" />
+        <h3>Sistemas de Frenos</h3>
+        <div class="muted">Frenos de alta calidad que garantizan la seguridad de tu automóvil.</div>
+      </div>
+
+      <div class="svc">
+        <img src="https://cdn.pixabay.com/photo/2017/08/06/00/57/car-wheel-2586940_1280.jpg" alt="Llantas y rines" style="width:100%;border-radius:10px;margin-bottom:10px" />
+        <h3>Llantas y Rines</h3>
+        <div class="muted">Productos duraderos para un manejo seguro y cómodo.</div>
+      </div>
+    </section>
+
+    <section id="nosotros" style="margin-top:34px">
+      <div class="hero-card">
+        <h3>¿Quiénes somos?</h3>
+        <p class="muted">En BUNKA nos especializamos en proveer autopartes de calidad. Estamos ubicados en Coyoacán, Ciudad de México, y trabajamos con el compromiso de brindarte productos seguros y un servicio confiable.</p>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>BUNKA</strong>
+        <div class="muted">Proveedor de autopartes en Coyoacán, CDMX</div>
+      </div>
+      <div style="text-align:right">
+        <div class="muted">Escríbenos: <a href="mailto:bunkagrupo@gmail.com">bunkagrupo@gmail.com</a></div>
+        <div class="muted">© BUNKA — 2025</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function openMail(){
+      window.location.href = 'mailto:bunkagrupo@gmail.com';
+    }
+  </script>
+</body>
+</html>
